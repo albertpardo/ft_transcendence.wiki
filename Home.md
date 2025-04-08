@@ -18,7 +18,7 @@ Here can put the links to share
 ### Node
 
 - [Node Docs (last)](https://nodejs.org/docs/latest/api/)
-
+- [ Nodejs Curso Práctico desde Cero](https://www.youtube.com/watch?v=i3OdKwuBjeM)
 ### SQLite
 
 - [SQLite Docs](https://sqlite.org/docs.html)
