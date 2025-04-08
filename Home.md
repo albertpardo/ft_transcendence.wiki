@@ -5,5 +5,6 @@
 Here can put the links to share
 
 ### Typescript
-[Typescript Docs](https://www.typescriptlang.org/docs/)
-[Typescript HandBook](https://www.typescriptlang.org/docs/handbook/intro.html)
+
+- [Typescript Docs](https://www.typescriptlang.org/docs/)
+- [Typescript HandBook](https://www.typescriptlang.org/docs/handbook/intro.html)
