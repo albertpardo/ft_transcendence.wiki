@@ -10,3 +10,28 @@ Here can put the links to share
 
 - [Typescript Docs](https://www.typescriptlang.org/docs/)
 - [Typescript HandBook](https://www.typescriptlang.org/docs/handbook/intro.html)
+
+### Fastify
+
+- [Fastify Docs (last)](https://fastify.dev/docs/latest)
+
+### Node
+
+-[Node Docs (last)](https://nodejs.org/docs/latest/api/)
+
+### SQLite
+
+- [SQLite Docs(https://sqlite.org/docs.html)
+
+### Tailwindcss
+
+- [Tailwindcss Docs](https://tailwindcss.com/docs/installation/using-vite)
+
+### Solidity
+
+- [Solidity web](https://soliditylang.org/)
+- [Solidity Docs (last)](https://docs.soliditylang.org/en/v0.8.29/)
+
+### Avalanche
+
+- [Avalanche Web](https://www.avax.network/)
