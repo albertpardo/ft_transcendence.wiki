@@ -21,7 +21,7 @@ Here can put the links to share
 
 ### SQLite
 
-- [SQLite Docs(https://sqlite.org/docs.html)
+- [SQLite Docs](https://sqlite.org/docs.html)
 
 ### Tailwindcss
 
