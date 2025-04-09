@@ -35,3 +35,8 @@ Here can put the links to share
 ### Avalanche
 
 - [Avalanche Web](https://www.avax.network/)
+
+## Plugins usefull to vscode
+* Docker
+* Postman
+* Material Icon Theme
