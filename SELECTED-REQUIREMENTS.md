@@ -49,7 +49,7 @@ Key features and objectives include:
 
 This major module aims to enhance the system’s architecture by adopting a microservices design approach, enabling greater flexibility, scalability, and maintainability of the backend components.
 
-# Server-Side Pong
+## Server-Side Pong
 ### Major  15: Replace basic Pong with server-side Pong and implement an API.
 In this major module, the goal is to replace the basic Pong game with a server-side Pong game, accompanied by the implementation of an API. 
 
