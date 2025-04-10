@@ -40,3 +40,8 @@ Here can put the links to share
 * Docker
 * Postman
 * Material Icon Theme
+
+## Microservices
+- Wikipedia : [Arquitectura de microservicios](https://es.wikipedia.org/wiki/Arquitectura_de_microservicios)
+- Wikipedia : [Microservices](https://en.wikipedia.org/wiki/Microservices)
+- [https://microservices.io/](https://microservices.io/) by **Chris Richardson** (Author of **Microservices Patterns**)
