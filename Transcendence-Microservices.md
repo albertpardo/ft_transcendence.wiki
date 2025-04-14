@@ -1,11 +1,14 @@
 Ver [Tanscendence con Microservicios (graficados)](https://github.com/tdameros/42-transcendence/tree/main) usando API.
 
+Para Matchmaking system usan [Elo rating system](https://en.wikipedia.org/wiki/Elo_rating_system)
+
+
 ## Propuesta de Microservicios
 
 - Front
 	- Tailwind.css
 	- Typescript
-- Matchmaking system (use [Elo rating system](https://en.wikipedia.org/wiki/Elo_rating_system)????)
+- Matchmaking system
 	-Websokets?? 
 - Tournement
 	- Fastify
