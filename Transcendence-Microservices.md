@@ -1,0 +1,29 @@
+Ver [Tanscendence con Microservicios (graficados)](https://github.com/tdameros/42-transcendence/tree/main) usando API.
+
+## Propuesta de Microservicios
+
+- Front
+	- Tailwind.css
+	- Typescript
+- Matchmaking system (use [Elo rating system](https://en.wikipedia.org/wiki/Elo_rating_system)????)
+	-Websokets?? 
+- Tournement
+	- Fastify
+	- Node.js
+	- SQlite
+- User Management
+	- Fastify
+	- Node.js
+	- SQlite
+- Pong server - Game creator
+	- Fastify
+	- Node.js
+	- SQlite
+- Pong server - Game Server (for each game running)
+	- Fastify
+	- Node.js
+	- SQlite
+- Notification (para que aparezcan mensajes emergentes tipo *notification* en cada jugador o algo parecido)
+	- Fastify
+	- Node.js
+	- SQlite
