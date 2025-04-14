@@ -7,7 +7,7 @@ Usa 3 microservicios (cada uno usa un puerto y con ejemplo de código):
 - ProductService. Puerto *3002*
 - OrderService. Puerto *3003*
  
-Y un comunicador (usa [AXIOS](https://axios-http.com/es/docs/intro)
+Y un comunicador (usa [AXIOS](https://axios-http.com/es/docs/intro))
 - Communicator module will handle inter-service communication by sending HTTP requests between services.
 
 *OrderService* integrate a *Communicator*  to retrieve user and product information.
@@ -48,9 +48,9 @@ Presenta un ejemplo (sin Github) usando dos microservicios que devuelven un *Hel
 
 4. Secure your microservices: measures like authentication, authorization, and encryption can help protect your microservices from unauthorized access and data breaches. Tool JSON Web Tokens (JWT) using [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken). El código de ejemplo usa e puerto *3003*
 
-5. [No es útil para **Transcendence**] Serveless solution. **No manage Servers**.  Serverless platforms : [AWS Lambda](https://aws.amazon.com/lambda/), [Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview), or [Google Cloud Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview). Use patterns : [Choreography](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography), [Saga](https://microservices.io/patterns/data/saga.html)
+5. [No es útil para **Transcendence**] Serverless solution. **No manage Servers**.  Serverless platforms : [AWS Lambda](https://aws.amazon.com/lambda/), [Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview), or [Google Cloud Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview). Use patterns : [Choreography](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography), [Saga](https://microservices.io/patterns/data/saga.html)
 
-6. **API gateway** can handle tasks such as request routing, protocol transformation, data aggregation, and shared logic like authentication and rate limiting, acting as the entry point to the microservices ecosystem. Tools [Express](https://expressjs.com/) y **http-proxy**. Parece que el codigo de ejemplo no esta relacionado con los ejemplos de código anteriores . Aquí tiene las siguentes relaciones:
+6. **API gateway** can handle tasks such as request routing, protocol transformation, data aggregation, and shared logic like authentication and rate limiting, acting as the entry point to the microservices ecosystem. Tools [Express](https://expressjs.com/) y **http-proxy**. Parece que el código de ejemplo no esta relacionado con los ejemplos de código anteriores . Aquí tiene las siguientes relaciones:
 	- *orders* . puerto *3001*
 	- *inventory* . puerto *3002*
 	- *users* . puerto *3003*
