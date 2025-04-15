@@ -31,3 +31,7 @@ Para Matchmaking system usan [Elo rating system](https://en.wikipedia.org/wiki/E
         - Fastify
         - Node.js
         - SQlite
+    - Secure-data
+        - Fastify
+        - Node.js  	
+        - JSON Web Tokens (JWT) :jsonwebtoken
