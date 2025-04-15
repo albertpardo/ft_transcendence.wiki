@@ -136,10 +136,10 @@ Api Gateway permite redirigir el trafico entrante al servicio crrespondiente.
 
 ```txt
 Api Gateway ----------> User Service
-			|
-			|--> Chat Service
-			|
-			|--> Notification Service
+               |
+               |--> Chat Service
+               |
+               |--> Notification Service
 ```
 
 Each servicha has its own *.env* file
@@ -201,4 +201,3 @@ Folders struct:
 		- the ApiError class, which represents custom error objects used throughout the application to handle API-related errors
 		- the UserStatusStore class, which manages the online/offline status of users, facilitating real-time communication and notification delivery.
 		- exports utility functions and classes for easy access and use within the Notification Service
-
