@@ -38,15 +38,15 @@ Presenta un ejemplo (sin Github) usando dos microservicios que devuelven un *Hel
 
 ## [INTERESANTE] [From Concept to Implementation: Building Robust Microservices with Node.js](https://www.apriorit.com/dev-blog/how-to-build-microservices-with-node-js)
 
-1. **Microservices** Dos servicios (cada uno devuelve su propio mensaje): 
+1. **Microservices** Tres servicios (cada uno devuelve su propio mensaje): 
 	- **book-service** . Puerto : *3001*
 	- **order-service** . Puerto : *3002*
-
+	- **secure-data** . Puerto : *3003*
 2. Hay una función que hace de *service registration* y *healh check* usando [Consul](https://www.consul.io/). Hay un codigo de ejemplo .Perece que sólo resgistra el servicio **book-service** ( indica puerto 3004. ¿Para qué?)
 
 3. Intercomunicar los servicios  con [RESTful APIs](https://aws.amazon.com/what-is/restful-api/). Usa [Axios](https://axios-http.com/ ). Hay un ejemplo de código para  **order-service** usando *RESTful APIs*
 
-4. Secure your microservices: measures like authentication, authorization, and encryption can help protect your microservices from unauthorized access and data breaches. Tool JSON Web Tokens (JWT) using [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken). El código de ejemplo usa e puerto *3003*
+4. Secure your microservices: measures like authentication, authorization, and encryption can help protect your microservices from unauthorized access and data breaches. Tool JSON Web Tokens (JWT) using [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken). El código de ejemplo usa el servicio **secure-data** el puerto *3003*
 
 5. [No es útil para **Transcendence**] Serveless solution. **No manage Servers**.  Serverless platforms : [AWS Lambda](https://aws.amazon.com/lambda/), [Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview), or [Google Cloud Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview). Use patterns : [Choreography](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography), [Saga](https://microservices.io/patterns/data/saga.html)
 
@@ -132,7 +132,7 @@ Definición estraida de [Implementando middleware en Node.js](https://keepcoding
 
 #### Microservices structure
 
-Api Gateway permite redirigir el trafico entrante al servicio crrespondiente.
+Api Gateway permite redirigir el trafico entrante al servicio crrespondiente.
 
 ```txt
 Api Gateway ----------> User Service
@@ -158,7 +158,7 @@ Folders struct:
 	- /config    (Stores configuration settings for the User Service.)
 	- /controllers (Holds the AuthController file and handles registration and login logic). Here **AuthController** is used with JWT token.
 	- /database  (handle database connections and export models)
-	- /middlewares  
+	- /middlewares
 	- /routes (defines the routes and their corresponding handlers for message-related operations)
 	- /services (handles interactions with the RabbitMQ message broker, facilitating communication between microservices)
 	- /utils (functions for security and error-handling capabilities )
