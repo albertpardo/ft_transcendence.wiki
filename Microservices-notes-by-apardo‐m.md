@@ -1,6 +1,6 @@
 # Microservices with Node
 
-## [INTERESANTE] [Mastering Microservices with Node.js: A Step-by-Step Guide](https://medium.com/@azizmarzouki/mastering-microservices-with-node-js-a-step-by-step-guide-0aa0020cd27a)
+## [BASICO] [Mastering Microservices with Node.js: A Step-by-Step Guide](https://medium.com/@azizmarzouki/mastering-microservices-with-node-js-a-step-by-step-guide-0aa0020cd27a)
 
 Usa 3 microservicios (cada uno usa un puerto y con ejemplo de código):
 - UserService . Puerto *3001*
@@ -14,7 +14,7 @@ Y un comunicador (usa [AXIOS](https://axios-http.com/es/docs/intro))
 
 El artículo no pone código para esta parte, pero indica que hay que user Docker para contenizar cada servicio y Kubernetes para Orquestarlo.
 
-## [INTERESANTE] [Microservices Architecture with Node.js](https://www.linkedin.com/pulse/microservices-architecture-nodejs-juan-soares-vm9jf)
+## [BASICO] [Microservices Architecture with Node.js](https://www.linkedin.com/pulse/microservices-architecture-nodejs-juan-soares-vm9jf)
 
 **Key Components of Microservices with Node.js**
 
@@ -34,7 +34,7 @@ El artículo no pone código para esta parte, pero indica que hay que user Docke
 - Documentation: Maintain comprehensive API documentation using tools like [Swagger](https://swagger.io/) or [OpenAPI](https://www.openapis.org/).
 
 Presenta un ejemplo (sin Github) usando dos microservicios que devuelven un *Hello*, con una APIGATEWAY (usando axios). Y un Docker file para cada servicio (sólo esta para iel servicio 1) . Falta :
-	- el Docker para el servicio 2 y la gestiión con Kubernetes.
+	- el Docker para el servicio 2 y la gestión con Kubernetes.
 
 ## [INTERESANTE] [From Concept to Implementation: Building Robust Microservices with Node.js](https://www.apriorit.com/dev-blog/how-to-build-microservices-with-node-js)
 
@@ -48,9 +48,9 @@ Presenta un ejemplo (sin Github) usando dos microservicios que devuelven un *Hel
 
 4. Secure your microservices: measures like authentication, authorization, and encryption can help protect your microservices from unauthorized access and data breaches. Tool JSON Web Tokens (JWT) using [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken). El código de ejemplo usa e puerto *3003*
 
-5. [No es útil para **Transcendence**] Serverless solution. **No manage Servers**.  Serverless platforms : [AWS Lambda](https://aws.amazon.com/lambda/), [Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview), or [Google Cloud Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview). Use patterns : [Choreography](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography), [Saga](https://microservices.io/patterns/data/saga.html)
+5. [No es útil para **Transcendence**] Serveless solution. **No manage Servers**.  Serverless platforms : [AWS Lambda](https://aws.amazon.com/lambda/), [Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview), or [Google Cloud Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview). Use patterns : [Choreography](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography), [Saga](https://microservices.io/patterns/data/saga.html)
 
-6. **API gateway** can handle tasks such as request routing, protocol transformation, data aggregation, and shared logic like authentication and rate limiting, acting as the entry point to the microservices ecosystem. Tools [Express](https://expressjs.com/) y **http-proxy**. Parece que el código de ejemplo no esta relacionado con los ejemplos de código anteriores . Aquí tiene las siguientes relaciones:
+6. **API gateway** can handle tasks such as request routing, protocol transformation, data aggregation, and shared logic like authentication and rate limiting, acting as the entry point to the microservices ecosystem. Tools [Express](https://expressjs.com/) y **http-proxy**. Parece que el codigo de ejemplo no esta relacionado con los ejemplos de código anteriores . Aquí tiene las siguentes relaciones:
 	- *orders* . puerto *3001*
 	- *inventory* . puerto *3002*
 	- *users* . puerto *3003*
@@ -75,7 +75,7 @@ Presenta un ejemplo (sin Github) usando dos microservicios que devuelven un *Hel
 - Implement continuous monitoring and logging. Tools : [Winston](https://www.npmjs.com/package/winston), [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/), [Elastic Stack](https://www.elastic.co/elastic-stack) , [Datadog](https://www.datadoghq.com/) with [New Relic](https://newrelic.com/). There is an code example using [Winston](https://www.npmjs.com/package/winston).
 
 
-## [Building microservices with Node.js](https://blog.logrocket.com/building-microservices-node-js/#build-simple-microservice-application-node-js)
+## [INTRODUCTORIO] [Building microservices with Node.js](https://blog.logrocket.com/building-microservices-node-js/#build-simple-microservice-application-node-js)
 
 Presenta a idea básica de un blog :
 1. un servicio de posts (*postService*) . Permite añadir un post y consultar todos los post.
@@ -88,7 +88,7 @@ Los dos servicios se ejecutan en terminales diferentes con *node*
 
 Las consultas / poner (comentario/post) se realizan con **curl**
 
-### [Demystifying Microservices with Node.js: A Journey from Netflix's Semicolon Crisis to the Future of Software](https://dev.to/davydocsurg/demystifying-microservices-with-nodejs-a-journey-from-netflixs-semicolon-crisis-to-the-future-of-software-103e)
+### [INTRODUCTORIO] [Demystifying Microservices with Node.js: A Journey from Netflix's Semicolon Crisis to the Future of Software](https://dev.to/davydocsurg/demystifying-microservices-with-nodejs-a-journey-from-netflixs-semicolon-crisis-to-the-future-of-software-103e)
 
 Hace una intro a microservices con un ejemplo que paso en Netflix.
 
@@ -201,3 +201,4 @@ Folders struct:
 		- the ApiError class, which represents custom error objects used throughout the application to handle API-related errors
 		- the UserStatusStore class, which manages the online/offline status of users, facilitating real-time communication and notification delivery.
 		- exports utility functions and classes for easy access and use within the Notification Service
+
