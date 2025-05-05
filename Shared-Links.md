@@ -12,7 +12,7 @@ Here can put the links to share
 **Node**
 - [Node Docs (last)](https://nodejs.org/docs/latest/api/)
 - [Nodejs Curso Práctico desde Cero](https://www.youtube.com/watch?v=i3OdKwuBjeM)
-- [Curso de Node.js desde cero(minudev)](https://github.com/midudev/curso-node-js?tab=readme-ov-file)
+- [Curso de Node.js desde cero(midudev)](https://github.com/midudev/curso-node-js?tab=readme-ov-file)
 
 **SQLite**
 - [SQLite Docs](https://sqlite.org/docs.html)
